@@ -78,7 +78,7 @@ Palestrante: apresentações sobre música e arte visual.
 Resolução de Problemas · Trabalho em Equipe · Comunicação · Liderança · Aprendizado Contínuo · Pensamento Analítico
 
 📫 Vamos conversar?
-💼 LinkedIn
+💼 LinkedIn: https://www.linkedin.com/in/andr%C3%A9-luiz-filho-726b6a324/
 🐙 GitHub
 
 ⭐ Obrigado por visitar meu perfil!
